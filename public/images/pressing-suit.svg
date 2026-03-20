@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Black Nigerian man pressing a suit</title>
+  <desc id="desc">Illustrated pressing scene featuring a Black Nigerian man ironing a suit in a bright laundry workspace.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#DBEAFE" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)" rx="40" />
+  <circle cx="980" cy="130" r="110" fill="#D1FAE5" />
+  <circle cx="220" cy="170" r="80" fill="#DBEAFE" />
+  <rect x="100" y="680" width="980" height="90" rx="24" fill="#CBD5E1" opacity="0.55" />
+  <ellipse cx="610" cy="760" rx="280" ry="30" fill="#64748B" opacity="0.22" />
+  <rect x="790" y="180" width="220" height="34" rx="17" fill="#94A3B8" />
+  <rect x="818" y="214" width="12" height="228" rx="6" fill="#94A3B8" />
+  <rect x="970" y="214" width="12" height="228" rx="6" fill="#94A3B8" />
+  <path d="M888 260c18 0 34 14 34 34v126H854V294c0-20 16-34 34-34z" fill="#1E293B" />
+  <path d="M876 255l12 12 12-12" stroke="#BFDBFE" stroke-width="8" stroke-linecap="round" />
+  <circle cx="450" cy="265" r="66" fill="#8B5A2B" />
+  <path d="M389 253c8-56 118-70 132 0 5-48-20-94-66-94-45 0-77 45-66 94z" fill="#111827" />
+  <path d="M354 515c0-105 50-165 101-165 54 0 101 60 101 165v110H354V515z" fill="#2563EB" />
+  <rect x="404" y="382" width="86" height="52" rx="24" fill="#F5D0B5" />
+  <rect x="382" y="440" width="154" height="175" rx="30" fill="#FFFFFF" />
+  <path d="M382 515h154" stroke="#DBEAFE" stroke-width="16" stroke-linecap="round" />
+  <path d="M544 470c92 10 170 52 220 116l-54 38c-36-48-92-79-174-90l8-64z" fill="#2563EB" />
+  <path d="M290 485c-55 16-102 58-124 108l58 22c13-34 46-65 95-76l-29-54z" fill="#2563EB" />
+  <rect x="620" y="535" width="290" height="56" rx="28" fill="#E2E8F0" stroke="#94A3B8" stroke-width="8" />
+  <path d="M630 565h270" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" />
+  <rect x="694" y="590" width="22" height="138" rx="11" fill="#94A3B8" />
+  <rect x="820" y="590" width="22" height="138" rx="11" fill="#94A3B8" />
+  <path d="M714 526l94-14-5 44-104 11 15-41z" fill="#0F172A" />
+  <rect x="355" y="625" width="60" height="120" rx="24" fill="#334155" />
+  <rect x="492" y="625" width="60" height="120" rx="24" fill="#334155" />
+  <rect x="346" y="744" width="78" height="16" rx="8" fill="#0F172A" />
+  <rect x="483" y="744" width="78" height="16" rx="8" fill="#0F172A" />
+</svg>

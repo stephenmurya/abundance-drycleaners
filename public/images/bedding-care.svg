@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Black African team folding bedding</title>
+  <desc id="desc">Illustrated household laundry scene with a Black African team folding bedding in a clean workspace.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC" />
+      <stop offset="100%" stop-color="#E0F2FE" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)" rx="40" />
+  <circle cx="970" cy="150" r="106" fill="#D1FAE5" />
+  <circle cx="190" cy="160" r="90" fill="#DBEAFE" />
+  <rect x="100" y="685" width="1000" height="78" rx="22" fill="#CBD5E1" opacity="0.55" />
+  <ellipse cx="600" cy="756" rx="330" ry="28" fill="#64748B" opacity="0.22" />
+  <rect x="300" y="520" width="620" height="118" rx="28" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="10" />
+  <rect x="348" y="555" width="520" height="48" rx="24" fill="#E0F2FE" />
+  <path d="M392 555h438" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" />
+  <circle cx="330" cy="280" r="64" fill="#8B5A2B" />
+  <path d="M274 270c12-54 112-64 128 0 5-42-18-82-66-82-42 0-72 36-62 82z" fill="#111827" />
+  <path d="M250 520c0-104 42-162 92-162s92 58 92 162v96H250v-96z" fill="#1E40AF" />
+  <rect x="292" y="390" width="82" height="50" rx="24" fill="#F5D0B5" />
+  <path d="M428 470c56 10 108 44 138 90l-44 36c-28-34-62-54-110-68l16-58z" fill="#1E40AF" />
+  <circle cx="872" cy="286" r="66" fill="#8B5A2B" />
+  <path d="M814 276c10-56 118-66 132 0 4-44-18-88-70-88-46 0-76 40-62 88z" fill="#1F2937" />
+  <path d="M790 524c0-108 44-166 96-166s96 58 96 166v94H790v-94z" fill="#0F766E" />
+  <rect x="830" y="392" width="84" height="50" rx="24" fill="#F5D0B5" />
+  <path d="M788 470c-56 10-104 40-138 90l46 36c28-34 60-56 108-68l-16-58z" fill="#0F766E" />
+  <rect x="262" y="616" width="58" height="122" rx="24" fill="#334155" />
+  <rect x="356" y="616" width="58" height="122" rx="24" fill="#334155" />
+  <rect x="804" y="616" width="58" height="122" rx="24" fill="#334155" />
+  <rect x="900" y="616" width="58" height="122" rx="24" fill="#334155" />
+  <rect x="252" y="736" width="74" height="16" rx="8" fill="#0F172A" />
+  <rect x="346" y="736" width="74" height="16" rx="8" fill="#0F172A" />
+  <rect x="794" y="736" width="74" height="16" rx="8" fill="#0F172A" />
+  <rect x="890" y="736" width="74" height="16" rx="8" fill="#0F172A" />
+</svg>

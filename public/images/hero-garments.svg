@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="title desc">
+  <title id="title">Black Nigerian professional holding pressed garments</title>
+  <desc id="desc">Illustrated dry cleaning hero scene with a smiling Black Nigerian professional holding fresh garments in a bright laundry studio.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#F8FBFF" />
+      <stop offset="100%" stop-color="#E5F3EC" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#bg)" rx="40" />
+  <circle cx="980" cy="120" r="100" fill="#DBEAFE" />
+  <circle cx="210" cy="170" r="80" fill="#D1FAE5" />
+  <rect x="110" y="180" width="220" height="420" rx="28" fill="#E2E8F0" />
+  <circle cx="220" cy="315" r="78" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="14" />
+  <circle cx="220" cy="315" r="34" fill="#DBEAFE" />
+  <rect x="150" y="645" width="900" height="120" rx="24" fill="#C7D2FE" opacity="0.6" />
+  <ellipse cx="720" cy="760" rx="220" ry="34" fill="#A5B4FC" opacity="0.28" />
+  <rect x="705" y="210" width="230" height="40" rx="20" fill="#94A3B8" />
+  <rect x="735" y="240" width="12" height="255" rx="6" fill="#94A3B8" />
+  <rect x="895" y="240" width="12" height="255" rx="6" fill="#94A3B8" />
+  <path d="M760 275c18 0 34 14 34 34v62h-68v-62c0-20 16-34 34-34z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="8" />
+  <path d="M820 275c18 0 34 14 34 34v62h-68v-62c0-20 16-34 34-34z" fill="#1E40AF" opacity="0.9" />
+  <path d="M880 275c18 0 34 14 34 34v62h-68v-62c0-20 16-34 34-34z" fill="#10B981" opacity="0.9" />
+  <circle cx="560" cy="265" r="68" fill="#8B5A2B" />
+  <path d="M500 257c12-58 118-64 132 0 4-45-22-92-68-92-48 0-78 47-64 92z" fill="#1F2937" />
+  <path d="M470 470c0-92 48-144 94-144s94 52 94 144v148H470V470z" fill="#1E40AF" />
+  <rect x="516" y="348" width="88" height="54" rx="24" fill="#F5D0B5" />
+  <rect x="495" y="430" width="138" height="168" rx="28" fill="#F9FAFB" />
+  <rect x="495" y="510" width="138" height="16" fill="#DBEAFE" />
+  <path d="M500 398l28 38 32-28 32 28 30-38" fill="#FFFFFF" />
+  <rect x="505" y="618" width="55" height="115" rx="24" fill="#334155" />
+  <rect x="570" y="618" width="55" height="115" rx="24" fill="#334155" />
+  <rect x="500" y="732" width="70" height="18" rx="9" fill="#0F172A" />
+  <rect x="564" y="732" width="70" height="18" rx="9" fill="#0F172A" />
+  <path d="M470 448c-54 10-96 58-110 114l56 15c11-36 35-68 78-78l-24-51z" fill="#1E40AF" />
+  <path d="M658 448c55 10 100 58 114 114l-56 15c-11-36-36-68-82-78l24-51z" fill="#1E40AF" />
+  <path d="M780 520l90 16-12 64-186-28 108-52z" fill="#F5D0B5" />
+  <path d="M742 502c54 0 102 34 120 84l-145-20 25-64z" fill="#FFFFFF" stroke="#94A3B8" stroke-width="8" />
+  <path d="M726 525h112" stroke="#94A3B8" stroke-width="8" stroke-linecap="round" />
+  <path d="M675 575l165 25" stroke="#94A3B8" stroke-width="8" stroke-linecap="round" />
+  <path d="M337 560h150c26 0 48 22 48 48v70H289v-70c0-26 22-48 48-48z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="8" />
+  <rect x="320" y="595" width="182" height="26" rx="13" fill="#DBEAFE" />
+  <rect x="320" y="635" width="120" height="18" rx="9" fill="#D1FAE5" />
+  <circle cx="1020" cy="620" r="54" fill="#DBEAFE" />
+  <path d="M1003 620l12 12 26-30" stroke="#1E40AF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
